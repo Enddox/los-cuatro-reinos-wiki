@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+
+  /* Papel y tinta — tema noche de bajo brillo */
+  --paper: #1c1b19;
+  --paper-light: #252320;
+  --paper-deep: #161513;
+  --paper-edge: #3a3631;
+  --paper-raised: #2c2925;
+  --ink: #ddd7cb;
+  --ink-soft: #c4bcae;
+  --ink-muted: #a39b8d;
+  --ink-faint: #958d80;
+
+  /* Reglas y acentos */
+  --rule: rgba(221, 215, 203, 0.12);
+  --rule-strong: rgba(221, 215, 203, 0.24);
+  --line: rgba(221, 215, 203, 0.3);
+  --line-strong: rgba(221, 215, 203, 0.44);
+  --rubric: #d3917d;
+  --rubric-deep: #e6ab99;
+  --rubric-tint: rgba(211, 145, 125, 0.1);
+  --rubric-tint-soft: rgba(211, 145, 125, 0.06);
+  --gold: #c6a978;
+  --gold-line: #8d7650;
+  --selection: #4b3c31;
+  --surface: rgba(37, 35, 32, 0.78);
+  --field-bg: rgba(255, 255, 255, 0.05);
+  --field-bg-hover: rgba(255, 255, 255, 0.08);
+  --hover-tint: rgba(255, 255, 255, 0.055);
+  --shadow-card: 0 14px 24px -24px rgba(0, 0, 0, 0.6);
+  --shadow-card-hover: 0 20px 28px -24px rgba(0, 0, 0, 0.65);
+  --shadow-accent: rgba(211, 145, 125, 0.14);
+
+  /* Rangos */
+  --rank-comun: #8fae8b;
+  --rank-raro: #82b5d8;
+  --rank-epico: #b7a0e2;
+  --rank-alpha: #d99f68;
+
+  /* Tipografía */
+  --font-display: 'Cinzel', 'Times New Roman', serif;
+  --font-body: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Medidas */
+  --header-h: 104px;
+  --container: 1320px;
+  --gutter: clamp(18px, 4vw, 44px);
+  --radius: 2px;
+
+  /* Movimiento */
+  --ease-out: cubic-bezier(0.22, 0.7, 0.25, 1);
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --dur-slow: 520ms;
+}
