@@ -6,6 +6,13 @@ Es una wiki de **solo texto** con **tema oscuro de bajo brillo**: no hay fotos, 
 
 El proyecto vive en `D:\Godot\Bestiario`; la carpeta conserva el nombre anterior.
 
+## Página publicada
+
+- **URL pública:** https://enddox.github.io/los-cuatro-reinos-wiki/
+- **Repositorio:** https://github.com/Enddox/los-cuatro-reinos-wiki
+- La rama `main` contiene el código fuente. La rama `gh-pages` contiene el sitio compilado (`dist/`) que sirve GitHub Pages.
+- Para actualizar la web: `npm run build` y subir el contenido de `dist/` (con `.nojekyll`) a la rama `gh-pages`.
+
 ## Cómo ejecutarla
 
 Requiere Node.js 20 o superior.
